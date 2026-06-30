@@ -1,0 +1,16 @@
+echo "Welcome! This system info script is created by Zulhilmi"
+echo "Current Date and Time:"
+date
+
+echo "------------------------"
+echo "Disk Usage:"
+df -h
+
+echo "------------------------"
+echo "Memory Usage:"
+free -h
+
+echo "------------------------" echo "Top 5 Processes by CPU Usage:" ps 
+-eo pid,ppid,cmd,%cpu --sort=-%cpu | head -n 6 
+LOGFILE=~/linux_assigment/logs/system_log_$(date +%Y%m%d).log exec > 
+>(tee -a "$LOGFILE") 2>&1

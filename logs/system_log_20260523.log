@@ -1,0 +1,139 @@
+[?2004h]0;zul@LAPTOP-DHSCS4G3: ~/linux_assigment/documents[01;32mzul@LAPTOP-DHSCS4G3[00m:[01;34m~/linux_assigment/documents[00m$ [7mcd ~/linux_assigment/scripts[27mcd ~/linux_assigment/scripts
+[?2004l-bash: cd: /home/zul/linux_assigment/scripts: No such file or directory
+[?2004h]0;zul@LAPTOP-DHSCS4G3: ~/linux_assigment/documents[01;32mzul@LAPTOP-DHSCS4G3[00m:[01;34m~/linux_assigment/documents[00m$ [7mcd ~/linux_assigment/scripts[27mcd ~/linux_assigment/scripts[1Ps[C[Kt
+[?2004l[?2004h]0;zul@LAPTOP-DHSCS4G3: ~/linux_assigment/script[01;32mzul@LAPTOP-DHSCS4G3[00m:[01;34m~/linux_assigment/script[00m$ [7mnano system_info.sh[27mnano system_info.sh
+[?2004l[?2004h[?1049h[22;0;0t[1;24r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[22;35H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 7.2                     system_info.sh                               [1;79H(B[m[23d(B[0;7m^G(B[m Help[14G(B[0;7m^O(B[m Write Out (B[0;7m^W(B[m Where Is  (B[0;7m^K(B[m Cut[53G(B[0;7m^T(B[m Execute   (B[0;7m^C(B[m Location[24d(B[0;7m^X(B[m Exit[14G(B[0;7m^R(B[m Read File (B[0;7m^\(B[m Replace   (B[0;7m^U(B[m Paste     (B[0;7m^J(B[m Justify   (B[0;7m^/(B[m Go To Line[2d[?12l[?25h[?25l[1;51H(B[0;7m*[22d(B[m[K[1;79H[2d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Welcome! This system info script is created by Zulhilmi"[22;29H[39m(B[0;7m[ Justified paragraph ](B[m[3d[?12l[?25h[?25l[22d[K[3d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Current Date and Time:"[4d[39m(B[mdate[6d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"------------------------"[22;29H[39m(B[0;7m[ Justified paragraph ](B[m[7d[?12l[?25h[?25l[22d[K[7d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Disk Usage:"[8d[39m(B[mdf(B[0;1m[35m -h[10d[34mecho[39m(B[m (B[0;1m[33m"------------------------"[22;29H[39m(B[0;7m[ Justified paragraph ](B[m[11d[?12l[?25h[?25l[22d[K[11d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Memory Usage:"[12d[39m(B[mfree(B[0;1m[35m -h[14d[34mecho[39m(B[m (B[0;1m[33m"------------------------"[22;29H[39m(B[0;7m[ Justified paragraph ](B[m[15d[?12l[?25h[?25l[22d[K[15d(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Top 5 Processes by CPU Usage:"[16d[39m(B[mps -eo pid,ppid,cmd,%cpu(B[0;1m[35m --[34msort(B[0m[32m=[39m(B[m-%cpu [32m|[39m(B[m (B[0;1m[34mhead[35m -n[39m(B[m 6[22;29H(B[0;7m[ Justified paragraph ](B[m[14;33H(B[0;1m[34mecho[39m(B[m (B[0;1m[33m"Top 5 Processes by CPU Usage:"[39m(B[m ps[42m [15d[49m(B[m-eo pid,ppid,cmd,%cpu(B[0;1m[35m --[34msort(B[0m[32m=[39m(B[m-%cpu [32m|[39m(B[m (B[0;1m[34mhead[35m -n[39m(B[m 6[16d[K[?12l[?25h[?25lLOGFILE[32m=[39m(B[m~/linux_assigment/logs/system_log_[32m$([39m(B[mdate +%Y%m%d[32m)[39m(B[m.log[22;52H[15;47H[42m [17d[49m(B[m[?12l[?25h[?25l[32mexec[39m(B[m [32m>[39m(B[m [32m>([39m(B[mtee(B[0;1m[35m -a[39m(B[m (B[0;1m[33m"$LOGFILE"(B[0m[32m)[39m(B[m 2[32m>&[39m(B[m1[22;52H[16;63H[32mexec[39m(B[m [32m>[39m[42m [17d[49m(B[m[7P[18d[?12l[?25h[24;1H[?1049l[23;0;0t[?1l>[?2004lReceived SIGHUP or SIGTERM
+
+Buffer written to system_info.sh.save
+Current Date and Time:
+Sat May 23 14:50:24 +08 2026
+------------------------
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         238G  192G   47G  81% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            2.9G  100K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  2.7M  2.9G   1% /init
+none            2.9G  532K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   76K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   76K  2.9G   1% /mnt/wslg/doc
+C:\             238G  192G   47G  81% /mnt/c
+D:\             477G  319G  159G  67% /mnt/d
+tmpfs           2.9G   20K  2.9G   1% /run/user/1000
+------------------------
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       500Mi       5.1Gi       3.8Mi       281Mi       5.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+------------------------
+Top 5 Processes by CPU Usage:
+    PID    PPID CMD                         %CPU
+      1       0 /sbin/init                   0.1
+   2089    2087 -bash                        0.1
+     43       1 /usr/lib/systemd/systemd-jo  0.0
+   2053       1 /usr/libexec/wsl-pro-servic  0.0
+    628       1 /usr/lib/systemd/systemd --  0.0
+Current Date and Time:
+Sat May 23 15:41:07 +08 2026
+------------------------
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         238G  192G   47G  81% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            2.9G   80K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  2.7M  2.9G   1% /init
+none            2.9G  516K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   76K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   76K  2.9G   1% /mnt/wslg/doc
+C:\             238G  192G   47G  81% /mnt/c
+D:\             477G  319G  159G  67% /mnt/d
+tmpfs           2.9G   16K  2.9G   1% /run/user/1000
+------------------------
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       472Mi       5.0Gi       3.8Mi       428Mi       5.3Gi
+Swap:          2.0Gi          0B       2.0Gi
+------------------------
+Top 5 Processes by CPU Usage:
+    PID    PPID CMD                         %CPU
+      1       0 /sbin/init                   1.0
+     46       1 /usr/lib/systemd/systemd-jo  0.2
+    121       1 /usr/lib/systemd/systemd-re  0.2
+     93       1 /usr/lib/systemd/systemd-ud  0.1
+    429       1 /usr/lib/systemd/systemd --  0.1
+Current Date and Time:
+Sat May 23 15:44:28 +08 2026
+------------------------
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         238G  192G   47G  81% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            2.9G   80K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  2.7M  2.9G   1% /init
+none            2.9G  516K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   76K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   76K  2.9G   1% /mnt/wslg/doc
+C:\             238G  192G   47G  81% /mnt/c
+D:\             477G  319G  159G  67% /mnt/d
+tmpfs           2.9G   16K  2.9G   1% /run/user/1000
+------------------------
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       473Mi       5.0Gi       3.8Mi       428Mi       5.3Gi
+Swap:          2.0Gi          0B       2.0Gi
+------------------------
+Top 5 Processes by CPU Usage:
+    PID    PPID CMD                         %CPU
+      1       0 /sbin/init                   0.4
+    489     488 -bash                        0.2
+     46       1 /usr/lib/systemd/systemd-jo  0.1
+    121       1 /usr/lib/systemd/systemd-re  0.0
+     93       1 /usr/lib/systemd/systemd-ud  0.0
+Current Date and Time:
+Sat May 23 15:46:47 +08 2026
+------------------------
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         238G  192G   47G  81% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            2.9G   84K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  2.7M  2.9G   1% /init
+none            2.9G  516K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   76K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   76K  2.9G   1% /mnt/wslg/doc
+C:\             238G  192G   47G  81% /mnt/c
+D:\             477G  319G  159G  67% /mnt/d
+tmpfs           2.9G   16K  2.9G   1% /run/user/1000
+------------------------
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       474Mi       5.0Gi       3.8Mi       428Mi       5.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+------------------------
+Top 5 Processes by CPU Usage:
+    PID    PPID CMD                         %CPU
+      1       0 /sbin/init                   0.2
+    526     521 -bash                        0.1
+     46       1 /usr/lib/systemd/systemd-jo  0.0
+     93       1 /usr/lib/systemd/systemd-ud  0.0
+    121       1 /usr/lib/systemd/systemd-re  0.0
